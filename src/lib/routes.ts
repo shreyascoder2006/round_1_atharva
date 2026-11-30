@@ -15,7 +15,7 @@ export interface ViewMeta {
 }
 
 export const VIEWS: ViewMeta[] = [
-  { id: 'tower', slug: '', label: 'Control Tower', title: 'Control Tower' },
+  { id: 'tower', slug: 'tower', label: 'Control Tower', title: 'Control Tower' },
   { id: 'shipments', slug: 'shipments', label: 'Shipments', title: 'Shipments & Fleet Command' },
   { id: 'documents', slug: 'documents', label: 'Documents', title: 'Document Vault & AI X-Ray Studio' },
   { id: 'partners', slug: 'partners', label: 'Partners', title: 'Partner Marketplace & Quotes' },

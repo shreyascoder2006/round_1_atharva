@@ -16,7 +16,8 @@ describe('routes', () => {
   it('falls back to the Control Tower for unknown paths and tolerates trailing slashes', () => {
     expect(viewFromPath('/nope')).toBe('tower');
     expect(viewFromPath('/comms/')).toBe('comms');
-    expect(pathForView('tower')).toBe('/');
+    // "/" is the landing page, so the Control Tower has its own address.
+    expect(pathForView('tower')).toBe('/tower');
   });
 });
 

@@ -16,9 +16,11 @@ setConsoleFunction((type: string, message: string, ...params: unknown[]) => {
   fn(message, ...params);
 });
 
-// The landing page lives at /welcome; every other path is the app. Each loads only its own chunk.
-const welcome = window.location.pathname.slice(import.meta.env.BASE_URL.length).replace(/\/+$/, '') === 'welcome';
-const Root = lazy(welcome ? () => import('./landing/Landing') : () => import('./App'));
+// The landing page is the home page (/welcome still works); every other path is the app.
+// Each loads only its own chunk.
+const path = window.location.pathname.slice(import.meta.env.BASE_URL.length).replace(/\/+$/, '');
+const home = path === '' || path === 'welcome';
+const Root = lazy(home ? () => import('./landing/Landing') : () => import('./App'));
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

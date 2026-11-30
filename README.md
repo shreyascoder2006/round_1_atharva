@@ -20,7 +20,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:5173.
+Open http://localhost:5173. The home page is the landing page; the app's Control Tower is at `/tower`.
 
 | Script | What it does |
 | --- | --- |
@@ -38,7 +38,7 @@ The rail is 72px of icons, or 240px with labels (toggle with the button at the b
 
 | # | Workspace | URL | What it does |
 | --- | --- | --- | --- |
-| 1 | **Control Tower** | `/` | The real Earth from orbit (NASA day and night imagery, clouds, a thin atmosphere, stars) carrying the hero shipment's arc, a rotating radar aura and a tethered telemetry pin, plus 14 ambient trade lanes. Around it, four surfaces only: a command bar (shipment switcher, role, clock, Simulate, overflow), a context panel (Next step, then Overview, Documents and Activity), the 4D timeline, and a lens control with Layers. `?globe=classic` shows the original porcelain globe. |
+| 1 | **Control Tower** | `/tower` | The real Earth from orbit (NASA day and night imagery, clouds, a thin atmosphere, stars) carrying the hero shipment's arc, a rotating radar aura and a tethered telemetry pin, plus 14 ambient trade lanes. Around it, four surfaces only: a command bar (shipment switcher, role, clock, Simulate, overflow), a context panel (Next step, then Overview, Documents and Activity), the 4D timeline, and a lens control with Layers. `?globe=classic` shows the original porcelain globe. |
 | 2 | **Shipments & Fleet Command** | `/shipments` | KPI strip with sparklines (active, 94.2% on-time, at-risk, cargo value). Search and filters (All / Active / At Risk / Cleared). Shipments shown as a table or corridor cards, each with a multi-modal progress bar, an expandable milestone stepper, status, CO₂e, baton holder and **Track on 3D Globe →**. **+ New Shipment** books one of four real lanes and draws the new corridor on the globe. |
 | 3 | **Document Vault & AI X-Ray Studio** | `/documents` | Invoice, Packing List and e-BL side by side with live bezier connectors. Hover a field to trace it across all three documents. **Run AI Verification Scan** sweeps a beam and reports what it found; the seeded discrepancy pulses crimson until you click **Resolve with AI & Re-Sync**. Below: an RBAC document matrix with OCR confidence, and the e-BL chain of custody with real, verifiable SHA-256 hashes (copy one for a toast). |
 | 4 | **Partner Marketplace & Quotes** | `/partners` | Priority sliders and presets (Lowest Cost, Fastest Transit, Greenest CO₂e) re-score and re-rank four forwarder bids live. Bids carry Best Value / Fastest Customs / Lowest Carbon / Most Reliable badges, radial gauges and a head-to-head scorecard. **Assign Partner** swaps the forwarder everywhere: HUD, escrow payee, ledger, comms. |
