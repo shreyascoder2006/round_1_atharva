@@ -1,8 +1,7 @@
-import { StrictMode } from 'react';
+import { lazy, StrictMode, Suspense } from 'react';
 import { createRoot } from 'react-dom/client';
 import { setConsoleFunction } from 'three';
 
-import App from './App';
 import './index.css';
 
 /*
@@ -17,8 +16,14 @@ setConsoleFunction((type: string, message: string, ...params: unknown[]) => {
   fn(message, ...params);
 });
 
+// The landing page lives at /welcome; every other path is the app. Each loads only its own chunk.
+const welcome = window.location.pathname.slice(import.meta.env.BASE_URL.length).replace(/\/+$/, '') === 'welcome';
+const Root = lazy(welcome ? () => import('./landing/Landing') : () => import('./App'));
+
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <App />
+    <Suspense fallback={null}>
+      <Root />
+    </Suspense>
   </StrictMode>,
 );
